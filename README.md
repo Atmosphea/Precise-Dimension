@@ -1,32 +1,66 @@
 # Precise Dimension
 
-**A measurement tool for your mind, so you can vibe code accurately.**
+**Stop saying "a bit bigger." Say 13vh.**
 
-We built this tool because describing a layout in words is hard, especially when you're not a coder. Precise Dimension is for the non-coders. Measure anything on a page, see it in whatever unit you like, and know exactly how your layout should go, then hand those exact numbers to your AI.
+A free browser extension that shows the exact size of everything on a web page, then turns your changes into plain English you can paste to your AI.
 
-AI tools can see now, so a good layout screenshot matters more than ever. This is a tool for designers to revel in, and for the designer in everybody, as more of us take on creative roles in our lives.
+> A measurement tool for your mind, so you can vibe code accurately.
 
----
+## Why
 
-Click the icon on any web page and every box shows its size, in units you can say to your coding agent ("make the navbar 13vh tall and the logo 10vw wide"). You can also draw boxes, move and resize things like in Photoshop (even drag them out of the box they sit in), and copy all of it as a screenshot (the visible screen or the whole page) or as plain words.
+Describing a layout in words is hard, especially if you're not a coder. "Make it bigger" makes your AI guess. Precise Dimension gives you the numbers, in units you can say out loud:
 
-There's also a quicker way to install it: download `precise-dimension-1.0.0.zip` from the [latest release](https://github.com/Atmosphea/Precise-Dimension/releases/latest), unzip it, and choose that folder in step 4 below.
+> "Make the navbar 13vh tall and the logo 10vw wide."
+
+It's for the non-coders, and for the designer in everybody. AI tools can see now, so a good layout screenshot matters more than ever.
+
+## What you get
+
+- **Every box measured.** Click the icon and each box shows its size in vw/vh, px, %, rem, em, pt or Tailwind. Press **U** to switch units.
+- **Change mode.** Move and resize anything on the page like a Photoshop file. Things snap to each other and nothing else gets pushed around. Drag things out of their box.
+- **Copy as words.** One click copies a plain-English list of your changes, with exact sizes and CSS selectors. For example: `Link "Book a demo": width 131px → 159px; move it 67px right and 7px down`.
+- **Screenshots with the numbers in.** Copy or download the screen, or a stitched full-page screenshot at your screen's full sharpness.
+- **Private by design.** Runs only on the tab where you click it. It asks for `activeTab`, `scripting` and `storage`, makes no network requests and has no analytics.
+
+## Install
+
+**Chrome Web Store:** review pending. The store link will go here once it is approved.
+
+**Right now, from GitHub (Chrome, Arc, Brave, Edge, Comet, any Chromium browser):**
+
+1. Download `precise-dimension-1.0.0.zip` from the [latest release](https://github.com/Atmosphea/Precise-Dimension/releases/latest) and unzip it somewhere you'll keep it.
+2. Open the extensions page (`chrome://extensions`, `edge://extensions` or `comet://extensions`).
+3. Turn on **Developer mode** (top-right, or the left side in Edge).
+4. Click **Load unpacked** and choose the unzipped folder.
+5. Pin it: puzzle-piece icon, then the pin next to **Precise Dimension**.
+
+Or download the repository (**Code > Download ZIP**) and choose the `extension/build` folder.
+
+To update later, replace the folder, press the round reload arrow on the extension's card, and reload the tabs you use it on.
+
+## Try it in 30 seconds
+
+1. Open any page and press **Alt+Shift+D** (Option+Shift+D on a Mac).
+2. Hover a button. Press **U** a few times to change units.
+3. Click the **change mode** button, pick the button, press **D** to widen it, drag it somewhere.
+4. Click **copy as text** and paste into your AI tool.
+
+## FAQ
+
+**Does it work with Cursor / Lovable / Bolt / v0 / Claude Code?** There's no integration. You copy the text or screenshot and paste it into whatever AI tool you use.
+
+**Does it change my code?** No. Edits live in the tab's memory only. Refresh and the page is back to normal.
+
+**Does it send my data anywhere?** No. See [PRIVACY.md](PRIVACY.md).
+
+**Firefox or Safari?** Not yet. Open an issue if you would use it there.
+
+**License:** MIT. See [LICENSE](LICENSE).
+
+## About the repo
 
 - `extension/` holds the browser extension, which is what this README is about.
 - The other folders hold the original Precise Dimension web app (Next.js, exported from v0).
-
-## Install it (Comet, Chrome, Arc, Brave, Edge — any Chromium browser)
-
-1. Download this repository: on GitHub press **Code → Download ZIP**, then unzip it somewhere you'll keep it, for example `Documents`.
-2. Open the extensions page. Type one of these in the address bar:
-   - Comet: `comet://extensions`
-   - Chrome, Arc, Brave: `chrome://extensions`
-   - Edge: `edge://extensions`
-3. Turn on **Developer mode** (a switch in the top-right corner, or the left side in Edge).
-4. Click **Load unpacked** and choose the `extension/build` folder inside the unzipped download.
-5. Pin it: click the puzzle-piece icon next to the address bar, then the pin next to **Precise Dimension**.
-
-To update later, replace the folder with the newer download. Then press the round **reload** arrow on the Precise Dimension card on the extensions page and reload the tabs you use it on.
 
 ## Use it
 
